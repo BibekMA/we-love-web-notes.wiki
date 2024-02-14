@@ -16,4 +16,8 @@ We kregen een aantal technieken te zien met bijvoorbeeld Arial, ze staan in mijn
 
 ![Screenshot_20240126-170745_Samsung Notes](https://github.com/BibekMA/we-love-web-notes/assets/144009662/e50db135-be4a-4979-9f0e-8db39e4dee28)
 
+# NodeJS vs Python
 
+https://medium.com/front-end-weekly/nodejs-vs-python-which-one-to-choose-for-2024-0477d3ab7d5a
+
+## 
